@@ -24,16 +24,16 @@ Uygulama Flutter ile geliştirilmiştir ve kullanıcıya görünen arayüz metin
 
 ## Uygulama Görselleri
 ### Giriş Ekranı
-![Giriş Ekranı](giris.png)
+<img src="giris.png" alt="Giriş Ekranı" width="260"/>
 
 ### Ürün Listesi Ekranı
-![Ürün Listesi Ekranı](store.png)
+<img src="store.png" alt="Ürün Listesi Ekranı" width="260"/>
 
 ### Ürün Detay Ekranı
-![Ürün Detay Ekranı](prodinfo.png)
+<img src="prodinfo.png" alt="Ürün Detay Ekranı" width="260"/>
 
 ### Sepet Ekranı
-![Sepet Ekranı](sepet.png)
+<img src="sepet.png" alt="Sepet Ekranı" width="260"/>
 
 ## Proje Yapısı
 ```text
